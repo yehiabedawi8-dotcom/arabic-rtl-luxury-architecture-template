@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALDWR Free Arabic RTL &amp; English Architecture Starter Template</title>
+  <meta name="description" content="Free open-source bilingual English (LTR) and Arabic (RTL) luxury interior design &amp; architecture HTML5 starter template by ALDWR Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="#top" class="logo" data-i18n="brand">ATELIER NOIR</a>
+      <div class="nav-r">
+        <a href="#work" data-i18n="navWork">Selected Work</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <button type="button" class="lang-btn" id="langBtn">العربية</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="kicker" data-i18n="kicker">FREE BILINGUAL EN / AR RTL STARTER</span>
+          <h1 data-i18n="h1">Timeless Interiors &amp; Architectural Spaces.</h1>
+          <p class="lead" data-i18n="lead">A clean, zero-dependency HTML5 + CSS3 starter template crafted for interior design studios, architects, and luxury showrooms across the Middle East.</p>
+          <div class="btns">
+            <a href="#contact" class="btn-dark" data-i18n="cta1">Start a Project</a>
+            <a href="https://aldwr.com/templates" target="_blank" rel="noopener" class="btn-line" data-i18n="cta2">Explore Pro Templates ↗</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="assets/hero.jpg" alt="Modern Luxury Interior Architecture" />
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="work">
+      <div class="wrap">
+        <span class="kicker" data-i18n="wKicker">PORTFOLIO SHOWCASE</span>
+        <h2 data-i18n="wTitle">Signature Residences &amp; Showrooms</h2>
+        <div class="grid-3">
+          <article class="card">
+            <img src="assets/project-1.jpg" alt="Coastal Residence" loading="lazy" />
+            <div class="card-b">
+              <span data-i18n="p1L">COASTAL VILLA · 1,400 m²</span>
+              <h3 data-i18n="p1T">Skyline Stone Residence</h3>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/project-2.jpg" alt="Modern Arabian Estate" loading="lazy" />
+            <div class="card-b">
+              <span data-i18n="p2L">PRIVATE ESTATE · 1,850 m²</span>
+              <h3 data-i18n="p2T">Sandstone Courtyard Villa</h3>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/project-3.jpg" alt="Turnkey Architecture" loading="lazy" />
+            <div class="card-b">
+              <span data-i18n="p3L">DESIGN &amp; BUILD · 920 m²</span>
+              <h3 data-i18n="p3T">Monolith Architectural Suite</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="contact">
+      <div class="wrap cta-box">
+        <h2 data-i18n="cTitle">Need Interactive Calculators, X-Ray Sliders &amp; Full Flagship Layouts?</h2>
+        <p data-i18n="cDesc">This free starter is MIT-licensed by ALDWR Studio. Upgrade to our 4 full commercial EN/AR RTL flagship templates or commission a bespoke website.</p>
+        <div class="btns" style="justify-content:center;">
+          <a href="https://aldwr.com/templates" target="_blank" rel="noopener" class="btn-dark" data-i18n="cBtn1">View All 4 Pro Templates ($49) ↗</a>
+          <a href="https://aldwr.com" target="_blank" rel="noopener" class="btn-line" data-i18n="cBtn2">Visit ALDWR Studio ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span>Open-Source Starter by <a href="https://aldwr.com" target="_blank" rel="noopener">ALDWR Studio</a></span>
+      <span class="ltr-num">+966 50 000 0000 · hello@yourbrand.com</span>
+    </div>
+  </footer>
+
+  <script>
+    const DICT = {
+      en: {
+        brand: "ATELIER NOIR", navWork: "Selected Work", navContact: "Contact",
+        kicker: "FREE BILINGUAL EN / AR RTL STARTER",
+        h1: "Timeless Interiors & Architectural Spaces.",
+        lead: "A clean, zero-dependency HTML5 + CSS3 starter template crafted for interior design studios, architects, and luxury showrooms across the Middle East.",
+        cta1: "Start a Project", cta2: "Explore Pro Templates ↗",
+        wKicker: "PORTFOLIO SHOWCASE", wTitle: "Signature Residences & Showrooms",
+        p1L: "COASTAL VILLA · 1,400 m²", p1T: "Skyline Stone Residence",
+        p2L: "PRIVATE ESTATE · 1,850 m²", p2T: "Sandstone Courtyard Villa",
+        p3L: "DESIGN & BUILD · 920 m²", p3T: "Monolith Architectural Suite",
+        cTitle: "Need Interactive Calculators, X-Ray Sliders & Full Flagship Layouts?",
+        cDesc: "This free starter is MIT-licensed by ALDWR Studio. Upgrade to our 4 full commercial EN/AR RTL flagship templates or commission a bespoke website.",
+        cBtn1: "View All 4 Pro Templates ($49) ↗", cBtn2: "Visit ALDWR Studio ↗"
+      },
+      ar: {
+        brand: "أتيليه نوار", navWork: "أبرز الأعمال", navContact: "تواصل معنا",
+        kicker: "قالب مجاني ثنائي اللغة (عربي RTL / إنجليزي)",
+        h1: "عمارة داخلية ومساحات فاخرة خالدة.",
+        lead: "قالب HTML5 و CSS3 مجاني ونظيف بدون أي مكتبات ثقيلة، مصمم لمكاتب التصميم الداخلي والعمارة والمعارض الراقية في العالم العربي والخليج.",
+        cta1: "ابدأ مشروعك", cta2: "استعرض القوالب الاحترافية ↗",
+        wKicker: "معرض الأعمال", wTitle: "قصور وفلل ومعارض مختارة",
+        p1L: "فيلا ساحلية · 1,400 م²", p1T: "مسكن الحجر والأفق",
+        p2L: "قصر خاص · 1,850 م²", p2T: "فيلا الفناء السلماني",
+        p3L: "تصميم وتنفيذ · 920 م²", p3T: "جناح مونوليث المعماري",
+        cTitle: "تحتاج حاسبات تفاعلية، مقارنة CAD، وتصاميم فلاجشيب كاملة؟",
+        cDesc: "هذا القالب المجاني برخصة MIT من استوديو ALDWR. يمكنك الترقية لباقة الـ 4 قوالب الاحترافية الكاملة أو طلب موقع مخصص لشركتك.",
+        cBtn1: "تصفح القوالب الاحترافية ($49) ↗", cBtn2: "زيارة استوديو ALDWR ↗"
+      }
+    };
+    let lang = "en";
+    document.getElementById("langBtn").addEventListener("click", () => {
+      lang = lang === "en" ? "ar" : "en";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.getElementById("langBtn").textContent = lang === "ar" ? "English" : "العربية";
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const k = el.getAttribute("data-i18n");
+        if (DICT[lang][k]) el.textContent = DICT[lang][k];
+      });
+    });
+  </script>
+</body>
+</html>
